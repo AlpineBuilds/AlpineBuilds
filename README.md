@@ -25,6 +25,7 @@ Built and tuned around the AYN Thor.
 | **Fire Emblem: Fortune's Weave** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-great.svg" alt="Great" align="middle" /> | Early chapters |
 | **Star Fox** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-great.svg" alt="Great" align="middle" /> | Full game |
 | **Donkey Kong Bananza** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | Several layers |
+| **Splatoon Raiders** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | First few raids |
 | **Mario Kart World** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | Races and free roam |
 | **Zelda: Ocarina of Time** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | 100% |
 
