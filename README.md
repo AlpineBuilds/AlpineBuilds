@@ -28,6 +28,7 @@ Built and tuned around the AYN Thor.
 | **Splatoon Raiders** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | First few raids |
 | **Mario Kart World** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | Races and free roam |
 | **Zelda: Ocarina of Time** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | 100% |
+| **Orbitals** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-playable.svg" alt="Playable" align="middle" /> | Opening areas |
 
 ### What goes into it
 
