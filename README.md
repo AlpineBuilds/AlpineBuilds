@@ -1,41 +1,38 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/alpine-banner.svg" alt="Alpine: your own games, running natively on Android" width="100%" />
-
 <p>
-  <a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://img.shields.io/github/v/release/AlpineBuilds/alpine-releases?include_prereleases&style=for-the-badge&label=Latest%20build&color=3FC7A8&labelColor=0E2540" alt="Latest build" /></a>
-  <a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://img.shields.io/github/downloads/AlpineBuilds/alpine-releases/total?style=for-the-badge&label=Downloads&color=6F94B6&labelColor=0E2540" alt="Total downloads" /></a>
-  <a href="https://ko-fi.com/alpineonandroid"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=0E2540" alt="Support Alpine on Ko-fi" /></a>
+<a href="https://github.com/AlpineBuilds/alpine-releases">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/header-small-dark.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/header-small-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/header-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/header-light.svg" alt="Alpine: your own games, running natively on Android" width="100%" />
+</picture>
+</a>
 </p>
 
-**Alpine runs games dumped from your own console natively on Android.**<br />
-Built and tuned around the AYN Thor.
+<p>
+<a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-download.svg" alt="Download" height="42" /></a>
+<a href="https://github.com/AlpineBuilds/alpine-releases#getting-started"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-start.svg" alt="Getting started" height="42" /></a>
+<a href="https://github.com/AlpineBuilds/alpine-releases/issues/new/choose"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-report.svg" alt="Report a problem" height="42" /></a>
+<a href="https://ko-fi.com/alpineonandroid"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-kofi.svg" alt="Ko-fi" height="42" /></a>
+</p>
 
-**[Download](https://github.com/AlpineBuilds/alpine-releases/releases)** &nbsp;·&nbsp; **[How each game runs](https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md)** &nbsp;·&nbsp; **[Getting started](https://github.com/AlpineBuilds/alpine-releases#getting-started)** &nbsp;·&nbsp; **[Report a problem](https://github.com/AlpineBuilds/alpine-releases/issues/new/choose)**
+Alpine runs games dumped from your own console natively on Android. It's built and tuned around the AYN Thor, and it's all free and open source.
 
-</div>
+<p>
+<a href="https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-dark.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-dark.svg" />
+  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
+</picture>
+</a>
+</p>
 
----
+Orbitals is the newest one and the most ambitious so far. It's made for two players, but one controller can play both, and I'm planning on building a CPU partner for it.
 
-### What it plays
+<p><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" /></p>
 
-| Game | Status&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Played |
-| :--- | :--- | :--- |
-| **Pokémon Pokopia** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-great.svg" alt="Great" align="middle" /> | First areas |
-| **Fire Emblem: Fortune's Weave** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-great.svg" alt="Great" align="middle" /> | Early chapters |
-| **Star Fox** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-great.svg" alt="Great" align="middle" /> | Full game |
-| **Donkey Kong Bananza** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | Several layers |
-| **Splatoon Raiders** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | First few raids |
-| **Mario Kart World** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | Races and free roam |
-| **Zelda: Ocarina of Time** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | 100% |
-| **Orbitals** | <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/status-good.svg" alt="Good" align="middle" /> | Opening through leaving the settlement |
+The Thor has two screens, so every game gets its own companion on the bottom one, like a live map, a radar or a checklist.
 
-### What goes into it
-
-A lot of the work is on the graphics side, like shaders, GPU memory and a Turnip driver built for the Thor's Adreno 740. The rest goes into the second screen, where every game gets its own companion with things like a live map, a radar or a checklist.
-
-<img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" />
-
-<br />
-
-Everything is free and open source. There's a [Ko-fi](https://ko-fi.com/alpineonandroid) if you'd like to help out, but it doesn't unlock anything.
+A lot of the work is on the graphics side, like shaders, GPU memory and a Turnip driver built for the Thor's Adreno 740. If you'd like to help out there's a [Ko-fi](https://ko-fi.com/alpineonandroid), though it doesn't unlock anything.
