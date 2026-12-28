@@ -24,12 +24,12 @@ Alpine runs games dumped from your own console natively on Android. It's built a
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-dark.svg" />
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-dark.svg" />
-  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
+  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 26 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
 </picture>
 </a>
 </p>
 
-Orbitals is the newest one and the most ambitious so far. It's made for two players, but one controller can play both, and I'm planning on building a CPU partner for it.
+Yoshi and the Mysterious Book is the newest one. Its companion is the book itself, so when you discover something it turns to that page and draws it in while you play. Orbitals is still the most ambitious one, with an experimental CPU partner for when there's nobody to play it with.
 
 <p><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" /></p>
 
