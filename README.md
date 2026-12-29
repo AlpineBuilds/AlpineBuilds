@@ -24,12 +24,12 @@ Alpine runs games dumped from your own console natively on Android. It's built a
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-dark.svg" />
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-dark.svg" />
-  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 26 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
+  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 26 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, ELDEN RING 25 to 45 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
 </picture>
 </a>
 </p>
 
-Yoshi and the Mysterious Book is the newest one. Its companion is the book itself, so when you discover something it turns to that page and draws it in while you play. Orbitals is still the most ambitious one, with an experimental CPU partner for when there's nobody to play it with.
+ELDEN RING is the newest one. Its companion is the game's own map with your position on it, and it can lead you to items, graces and bosses, or help you keep track of quests. In Yoshi and the Mysterious Book the companion is the book itself, so when you discover something it draws that page in while you play. Orbitals has an experimental CPU partner for when there's nobody to play it with.
 
 <p><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" /></p>
 
