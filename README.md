@@ -10,13 +10,13 @@
 </p>
 
 <p>
-<a href="https://github.com/AlpineBuilds/alpine-releases/releases"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-download.svg" alt="Download" height="42" /></a>
-<a href="https://github.com/AlpineBuilds/alpine-releases#getting-started"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-start.svg" alt="Getting started" height="42" /></a>
-<a href="https://github.com/AlpineBuilds/alpine-releases/issues/new/choose"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-report.svg" alt="Report a problem" height="42" /></a>
-<a href="https://ko-fi.com/alpineonandroid"><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-kofi.svg" alt="Ko-fi" height="42" /></a>
+<a href="https://github.com/AlpineBuilds/alpine-releases/releases"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-download-small.svg" /><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-download.svg" alt="Download" /></picture></a>
+<a href="https://github.com/AlpineBuilds/alpine-releases#getting-started"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-start-small.svg" /><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-start.svg" alt="Getting started" /></picture></a>
+<a href="https://github.com/AlpineBuilds/alpine-releases#something-not-working"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-report-small.svg" /><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-report.svg" alt="Report a problem" /></picture></a>
+<a href="https://github.com/AlpineBuilds/alpine-releases#support-development"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-support-small.svg" /><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/sign-support.svg" alt="Support development" /></picture></a>
 </p>
 
-Alpine runs games dumped from your own console natively on Android. It's built and tuned around the AYN Thor, and it's all free and open source.
+I make Alpine, which runs games dumped from your own console natively on Android. It's built and tuned around the AYN Thor, and it's all free and open source.
 
 <p>
 <a href="https://github.com/AlpineBuilds/alpine-releases/blob/main/COMPATIBILITY.md">
@@ -24,15 +24,18 @@ Alpine runs games dumped from your own console natively on Android. It's built a
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-dark.svg" />
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-small-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-dark.svg" />
-  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 26 to 60 fps, Orbitals 25 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Splatoon Raiders 30 to 53 fps, Mario Kart World 34 to 51 fps, ELDEN RING 25 to 45 fps, Zelda: Ocarina of Time 25 to 40 fps" width="100%" />
+  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/climb-light.svg" alt="How each game runs, best first: Pokémon Pokopia 60 fps, Fire Emblem: Fortune’s Weave 30 fps, Star Fox 55 to 60 fps, Yoshi and the Mysterious Book 30 to 60 fps, Splatoon Raiders 35 to 60 fps, Orbitals 20 to 30 fps, Donkey Kong Bananza 30 to 58 fps, Zelda: Ocarina of Time 25 to 50 fps, Mario Kart World 35 to 46 fps, ELDEN RING 30 to 42 fps" width="100%" />
 </picture>
 </a>
 </p>
 
-ELDEN RING is the newest one. Its companion is the game's own map with your position on it, and it can lead you to items, graces and bosses, or help you keep track of quests. In Yoshi and the Mysterious Book the companion is the book itself, so when you discover something it draws that page in while you play. Orbitals has an experimental CPU partner for when there's nobody to play it with.
+Every game gets its own companion on the Thor's second screen, like a live map, a radar or a checklist. In ELDEN RING it's the game's own map with your position on it, and in Yoshi and the Mysterious Book it's the book itself.
 
-<p><img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/companions.png" alt="Three companion screens: a mission map, a checklist and a journal" width="100%" /></p>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/companion-small.png" />
+  <img src="https://raw.githubusercontent.com/AlpineBuilds/alpine-releases/main/assets/map/companions.png" alt="Companion screens: a mission map, a checklist and a journal" width="100%" />
+</picture>
+</p>
 
-The Thor has two screens, so every game gets its own companion on the bottom one, like a live map, a radar or a checklist.
-
-A lot of the work is on the graphics side, like shaders, GPU memory and a Turnip driver built for the Thor's Adreno 740. If you'd like to help out there's a [Ko-fi](https://ko-fi.com/alpineonandroid), though it doesn't unlock anything.
+Most of the work is on the graphics side, like shaders, GPU memory and a GPU driver built for the Thor. If you'd like to help with it, there's more on that under [Support development](https://github.com/AlpineBuilds/alpine-releases#support-development).
